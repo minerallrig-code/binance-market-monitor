@@ -5,7 +5,7 @@ import monitor
 
 class IndicatorTests(unittest.TestCase):
     def test_ema_uses_sma_seed_then_smoothing(self):
-        self.assertAlmostEqual(monitor.ema([1, 2, 3, 4, 5], 3), 3.5)
+        self.assertAlmostEqual(monitor.ema([1, 2, 3, 4, 5], 3), 4.0)
 
     def test_ema_rejects_short_series(self):
         self.assertIsNone(monitor.ema([1, 2], 3))
