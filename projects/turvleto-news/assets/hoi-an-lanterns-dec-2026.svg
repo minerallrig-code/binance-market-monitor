@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#063f50"/><stop offset="1" stop-color="#f0a45b"/></linearGradient><linearGradient id="river" x2="0" y2="1"><stop stop-color="#075568"/><stop offset="1" stop-color="#082e43"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="1200" height="800" fill="url(#sky)"/><circle cx="900" cy="210" r="110" fill="#ffd28a" opacity=".5"/>
+<path d="M0 430 Q250 380 460 435 T900 420 T1200 440 V800 H0Z" fill="#b96b42"/>
+<g fill="#f4d19a" stroke="#75432f" stroke-width="8"><path d="M40 350 L170 260 300 350 V570 H40Z"/><path d="M280 390 L410 290 545 390 V565 H280Z"/><path d="M760 350 L900 245 1040 350 V560 H760Z"/><path d="M990 390 L1100 305 1200 390 V560 H990Z"/></g>
+<g fill="#164c51"><path d="M20 355 L170 245 320 355Z"/><path d="M260 395 L410 275 560 395Z"/><path d="M735 360 L900 225 1065 360Z"/><path d="M965 400 L1100 285 1230 400Z"/></g>
+<g fill="#ffd17a"><path d="M90 390h45v75H90zM210 390h45v75h-45zM340 430h45v65h-45zM455 430h45v65h-45zM820 390h48v75h-48zM950 390h48v75h-48zM1060 430h45v65h-45z"/></g>
+<rect y="560" width="1200" height="240" fill="url(#river)"/>
+<g opacity=".4" stroke="#f5b85c" stroke-width="5"><path d="M0 625 Q200 600 390 630T780 630T1200 620"/><path d="M50 710 Q250 680 500 715T1000 710"/><path d="M700 770 Q900 740 1180 770"/></g>
+<g stroke="#5b3529" stroke-width="7"><path d="M180 0v90M420 0v120M690 0v85M1040 0v110"/></g>
+<g><ellipse cx="180" cy="145" rx="54" ry="78" fill="#ffc34d" filter="url(#glow)" opacity=".55"/><ellipse cx="180" cy="145" rx="38" ry="58" fill="#ffca57"/><path d="M145 145h70M180 87v116" stroke="#a34f24" stroke-width="5"/>
+<ellipse cx="420" cy="180" rx="48" ry="70" fill="#27b8a8" filter="url(#glow)" opacity=".6"/><ellipse cx="420" cy="180" rx="34" ry="52" fill="#25b8a6"/><path d="M388 180h64M420 128v104" stroke="#075568" stroke-width="5"/>
+<ellipse cx="690" cy="145" rx="50" ry="72" fill="#e94c39" filter="url(#glow)" opacity=".55"/><ellipse cx="690" cy="145" rx="35" ry="54" fill="#ef6047"/><path d="M657 145h66M690 91v108" stroke="#87382b" stroke-width="5"/>
+<ellipse cx="1040" cy="170" rx="50" ry="72" fill="#ffc34d" filter="url(#glow)" opacity=".55"/><ellipse cx="1040" cy="170" rx="35" ry="54" fill="#ffc34d"/><path d="M1007 170h66M1040 116v108" stroke="#a34f24" stroke-width="5"/></g>
+<g fill="#f7c56a"><path d="M280 660q65-55 130 0l-20 20H300Z"/><path d="M830 690q55-48 110 0l-18 18h-74Z"/></g>
+<g fill="#063e4b"><circle cx="325" cy="645" r="10"/><circle cx="370" cy="645" r="10"/><circle cx="875" cy="676" r="9"/></g>
+<text x="60" y="755" fill="#fff2d4" font-family="Arial,sans-serif" font-size="34" font-weight="bold">ТУР В ЛЕТО • ВЬЕТНАМ</text>
+</svg>
