@@ -1,5 +1,5 @@
 {
-  "date_vietnam": "2026-11-30",
+  "date_vietnam": "2026-12-01",
   "method": "LONG-only historical signal audit: 1h EMA20/50 trend + 15m close above EMA20, RSI14 50-70 and positive MACD histogram; 5m RSI6/MACD rising is context only. Entry at next 15m open; measure next 1h high/low excursion. No fees, slippage, funding, stop/target or position sizing. Not a profitability backtest.",
   "symbols": {
     "BTCUSDT": {
@@ -14,8 +14,16 @@
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 0,
-      "results": []
+      "signals": 1,
+      "results": [
+        {
+          "time_utc": "2026-12-01T13:00:00+00:00",
+          "entry": 73.72,
+          "max_up_pct_1h": 0.1356,
+          "max_down_pct_1h": -1.2751,
+          "5m_early_turn": false
+        }
+      ]
     }
   }
 }
