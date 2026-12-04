@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#063f49"/><stop offset="1" stop-color="#0d7777"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe7a0"/><stop offset="1" stop-color="#d6a84e"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="930" cy="145" r="78" fill="#f5d78c" opacity=".18"/>
+<path d="M0 485 Q180 410 360 475 T720 470 T1200 435 V675 H0Z" fill="#07515b"/>
+<path d="M0 545 Q210 475 430 545 T850 530 T1200 500" fill="none" stroke="#53b8b0" stroke-width="5" opacity=".5"/>
+<g transform="translate(745 130)">
+<path d="M75 40 C42 40 15 67 15 100 C15 132 42 155 75 155 H255 C289 155 315 130 315 98 C315 68 292 44 262 42 C251 10 220 -10 187 -10 C151 -10 121 13 112 47 C101 42 88 40 75 40Z" fill="#e9f5f1" opacity=".95"/>
+<path d="M90 180 l-20 48 M155 180 l-20 48 M220 180 l-20 48" stroke="#f2cf77" stroke-width="12" stroke-linecap="round"/>
+<path d="M50 260 l-20 48 M115 260 l-20 48 M180 260 l-20 48" stroke="#f2cf77" stroke-width="12" stroke-linecap="round" opacity=".75"/>
+</g>
+<g transform="translate(105 160)">
+<path d="M0 210 L120 100 L240 210 V365 H0Z" fill="#f0c76d"/>
+<path d="M85 365 V250 Q120 215 155 250 V365" fill="#0c5a62"/>
+<path d="M30 240 V190 H75 V240 M165 240 V190 H210 V240" fill="#0b6570"/>
+<path d="M-20 210 L120 80 L260 210" fill="none" stroke="#ffe6a3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#fff4d7" font-family="Arial,sans-serif">
+<text x="105" y="95" font-size="28" letter-spacing="6" opacity=".85">ТУР В ЛЕТО · ПОЛЕЗНЫЙ СОВЕТ</text>
+<text x="105" y="590" font-size="54" font-weight="700">Погода перед дорогой</text>
+<text x="108" y="635" font-size="24" opacity=".9">Декабрьский маршрут начинается с прогноза</text>
+</g>
+<path d="M101 130 H560" stroke="url(#gold)" stroke-width="4"/>
+</svg>
