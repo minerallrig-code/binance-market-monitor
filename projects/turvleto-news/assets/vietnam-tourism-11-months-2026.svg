@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#073f49"/><stop offset="1" stop-color="#087f83"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe7a0"/><stop offset="1" stop-color="#dba642"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="980" cy="180" r="210" fill="#ffffff" opacity=".05"/><circle cx="140" cy="760" r="250" fill="#ffffff" opacity=".045"/>
+<path d="M0 690 Q260 620 480 700 T920 680 T1200 650 V900 H0Z" fill="#06343d" opacity=".6"/>
+<g fill="none" stroke="#f6d98a" stroke-width="8" opacity=".65"><path d="M830 680 Q920 570 1010 680"/><path d="M870 680 L870 560 M970 680 L970 560"/><path d="M840 560 Q920 470 1000 560"/></g>
+<g fill="#f4d17d" opacity=".9"><path d="M820 560 L920 470 L1020 560Z"/><rect x="855" y="560" width="130" height="110" rx="8"/><path d="M880 670V600h28v70 M935 670V600h28v70" fill="#07545a"/></g>
+<text x="90" y="125" fill="#ffe6a1" font-family="Arial,sans-serif" font-size="34" letter-spacing="5">ТУРИЗМ ВЬЕТНАМА · 2026</text>
+<text x="90" y="245" fill="#fff" font-family="Arial,sans-serif" font-size="66" font-weight="700">21,6 МЛН</text>
+<text x="90" y="315" fill="#fff" font-family="Arial,sans-serif" font-size="42">иностранных туристов</text>
+<text x="90" y="390" fill="#ffe6a1" font-family="Arial,sans-serif" font-size="48" font-weight="700">+12,6% за 11 месяцев</text>
+<rect x="90" y="455" width="650" height="3" fill="url(#gold)"/>
+<text x="90" y="535" fill="#fff" font-family="Arial,sans-serif" font-size="32">Ноябрь 2026</text>
+<text x="90" y="615" fill="#ffe6a1" font-family="Arial,sans-serif" font-size="62" font-weight="700">2,02 млн</text>
+<text x="90" y="675" fill="#fff" font-family="Arial,sans-serif" font-size="28">международных прибытий за месяц</text>
+<text x="90" y="820" fill="#d6eeee" font-family="Arial,sans-serif" font-size="24">Источник: Национальное управление по туризму Вьетнама</text>
+</svg>
