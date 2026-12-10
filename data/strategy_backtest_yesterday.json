@@ -1,266 +1,210 @@
 {
-  "date_vietnam": "2026-12-09",
+  "date_vietnam": "2026-12-10",
   "method": "LONG-only historical signal audit: 1h EMA20/50 trend + 15m close above EMA20, RSI14 50-70 and positive MACD histogram; 5m RSI6/MACD rising is context only. Entry at next 15m open; measure next 1h high/low excursion. No fees, slippage, funding, stop/target or position sizing. Not a profitability backtest.",
   "symbols": {
     "BTCUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 26,
+      "signals": 4,
       "results": [
         {
-          "time_utc": "2026-12-09T05:00:00+00:00",
-          "entry": 47508.5,
-          "max_up_pct_1h": 0.3189,
-          "max_down_pct_1h": -0.1255,
+          "time_utc": "2026-12-09T23:00:00+00:00",
+          "entry": 50213.9,
+          "max_up_pct_1h": 0.8561,
+          "max_down_pct_1h": -0.2647,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T05:15:00+00:00",
-          "entry": 47573.6,
-          "max_up_pct_1h": 0.1495,
-          "max_down_pct_1h": -0.2226,
+          "time_utc": "2026-12-09T23:15:00+00:00",
+          "entry": 50272.1,
+          "max_up_pct_1h": 0.7394,
+          "max_down_pct_1h": -0.5054,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T05:30:00+00:00",
-          "entry": 47626.6,
-          "max_up_pct_1h": 0.0527,
-          "max_down_pct_1h": -0.3622,
+          "time_utc": "2026-12-09T23:30:00+00:00",
+          "entry": 50540.5,
+          "max_up_pct_1h": 0.1448,
+          "max_down_pct_1h": -1.2614,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T05:45:00+00:00",
-          "entry": 47542.0,
-          "max_up_pct_1h": 0.3744,
-          "max_down_pct_1h": -0.2619,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T06:00:00+00:00",
-          "entry": 47558.8,
-          "max_up_pct_1h": 2.1472,
-          "max_down_pct_1h": -0.2971,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T06:15:00+00:00",
-          "entry": 47610.1,
-          "max_up_pct_1h": 2.0372,
-          "max_down_pct_1h": -0.4045,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T06:30:00+00:00",
-          "entry": 47454.2,
-          "max_up_pct_1h": 2.3724,
-          "max_down_pct_1h": -0.0773,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T06:45:00+00:00",
-          "entry": 47591.7,
-          "max_up_pct_1h": 2.0766,
-          "max_down_pct_1h": -0.0376,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T07:00:00+00:00",
-          "entry": 48199.8,
-          "max_up_pct_1h": 0.3824,
-          "max_down_pct_1h": -0.4975,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T07:15:00+00:00",
-          "entry": 48210.2,
-          "max_up_pct_1h": 0.3607,
-          "max_down_pct_1h": -0.5082,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T07:45:00+00:00",
-          "entry": 48243.3,
-          "max_up_pct_1h": 0.6523,
-          "max_down_pct_1h": -0.5765,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T08:00:00+00:00",
-          "entry": 48129.0,
-          "max_up_pct_1h": 0.8914,
-          "max_down_pct_1h": -0.3403,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T08:15:00+00:00",
-          "entry": 48036.6,
-          "max_up_pct_1h": 1.242,
-          "max_down_pct_1h": -0.0002,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T08:30:00+00:00",
-          "entry": 48319.0,
-          "max_up_pct_1h": 0.6503,
-          "max_down_pct_1h": -0.3487,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T09:00:00+00:00",
-          "entry": 48414.9,
-          "max_up_pct_1h": 0.4509,
-          "max_down_pct_1h": -0.6484,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T09:15:00+00:00",
-          "entry": 48268.4,
-          "max_up_pct_1h": 2.0786,
-          "max_down_pct_1h": -0.3468,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T09:30:00+00:00",
-          "entry": 48182.5,
-          "max_up_pct_1h": 2.2606,
-          "max_down_pct_1h": -0.1691,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T09:45:00+00:00",
-          "entry": 48152.2,
-          "max_up_pct_1h": 2.3249,
-          "max_down_pct_1h": -0.0455,
-          "5m_early_turn": true
-        },
-        {
-          "time_utc": "2026-12-09T10:00:00+00:00",
-          "entry": 48442.9,
-          "max_up_pct_1h": 1.7109,
-          "max_down_pct_1h": 0.0,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T10:15:00+00:00",
-          "entry": 48683.7,
-          "max_up_pct_1h": 0.3414,
-          "max_down_pct_1h": -0.5536,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T10:30:00+00:00",
-          "entry": 48559.2,
-          "max_up_pct_1h": 0.4629,
-          "max_down_pct_1h": -0.2986,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T10:45:00+00:00",
-          "entry": 48544.8,
-          "max_up_pct_1h": 0.4927,
-          "max_down_pct_1h": -0.269,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T11:00:00+00:00",
-          "entry": 48513.4,
-          "max_up_pct_1h": 0.5578,
-          "max_down_pct_1h": -0.2045,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T11:15:00+00:00",
-          "entry": 48669.6,
-          "max_up_pct_1h": 0.3707,
-          "max_down_pct_1h": -0.4046,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T11:30:00+00:00",
-          "entry": 48528.2,
-          "max_up_pct_1h": 2.0829,
-          "max_down_pct_1h": -0.1144,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-09T12:15:00+00:00",
-          "entry": 48783.2,
-          "max_up_pct_1h": 2.2321,
-          "max_down_pct_1h": -0.0031,
+          "time_utc": "2026-12-09T23:45:00+00:00",
+          "entry": 50401.8,
+          "max_up_pct_1h": 0.0016,
+          "max_down_pct_1h": -1.4371,
           "5m_early_turn": false
         }
       ]
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 2,
+      "signals": 12,
       "results": [
         {
-          "time_utc": "2026-12-09T16:15:00+00:00",
-          "entry": 1512.52,
-          "max_up_pct_1h": 0.3352,
-          "max_down_pct_1h": -0.923,
+          "time_utc": "2026-12-09T22:00:00+00:00",
+          "entry": 1503.71,
+          "max_up_pct_1h": 0.7229,
+          "max_down_pct_1h": -0.0951,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T16:30:00+00:00",
-          "entry": 1512.11,
-          "max_up_pct_1h": 0.1554,
-          "max_down_pct_1h": -1.3187,
+          "time_utc": "2026-12-09T22:15:00+00:00",
+          "entry": 1504.58,
+          "max_up_pct_1h": 0.6646,
+          "max_down_pct_1h": -0.1004,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T22:30:00+00:00",
+          "entry": 1507.4,
+          "max_up_pct_1h": 0.5606,
+          "max_down_pct_1h": -0.2872,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T22:45:00+00:00",
+          "entry": 1508.99,
+          "max_up_pct_1h": 0.4546,
+          "max_down_pct_1h": -0.3923,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:00:00+00:00",
+          "entry": 1505.31,
+          "max_up_pct_1h": 0.7002,
+          "max_down_pct_1h": -0.1143,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:15:00+00:00",
+          "entry": 1505.18,
+          "max_up_pct_1h": 0.7089,
+          "max_down_pct_1h": -0.4558,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:30:00+00:00",
+          "entry": 1513.53,
+          "max_up_pct_1h": 0.0971,
+          "max_down_pct_1h": -1.1239,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:45:00+00:00",
+          "entry": 1509.37,
+          "max_up_pct_1h": 0.0225,
+          "max_down_pct_1h": -0.9282,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-10T00:00:00+00:00",
+          "entry": 1504.87,
+          "max_up_pct_1h": 0.0605,
+          "max_down_pct_1h": -1.0307,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-10T06:45:00+00:00",
+          "entry": 1486.85,
+          "max_up_pct_1h": 0.302,
+          "max_down_pct_1h": -0.5044,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-10T07:00:00+00:00",
+          "entry": 1484.86,
+          "max_up_pct_1h": 0.0748,
+          "max_down_pct_1h": -0.9772,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-10T07:15:00+00:00",
+          "entry": 1484.73,
+          "max_up_pct_1h": 0.0815,
+          "max_down_pct_1h": -1.1989,
           "5m_early_turn": false
         }
       ]
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 7,
+      "signals": 11,
       "results": [
         {
-          "time_utc": "2026-12-09T13:45:00+00:00",
-          "entry": 62.02,
-          "max_up_pct_1h": 1.9349,
-          "max_down_pct_1h": -0.4192,
+          "time_utc": "2026-12-09T21:30:00+00:00",
+          "entry": 62.08,
+          "max_up_pct_1h": 0.4188,
+          "max_down_pct_1h": -0.4349,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T14:00:00+00:00",
-          "entry": 62.05,
-          "max_up_pct_1h": 1.8856,
-          "max_down_pct_1h": -0.4674,
+          "time_utc": "2026-12-09T21:45:00+00:00",
+          "entry": 61.9,
+          "max_up_pct_1h": 0.9855,
+          "max_down_pct_1h": -0.1454,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T14:15:00+00:00",
-          "entry": 61.81,
-          "max_up_pct_1h": 2.2812,
-          "max_down_pct_1h": 0.0,
+          "time_utc": "2026-12-09T22:00:00+00:00",
+          "entry": 61.96,
+          "max_up_pct_1h": 0.8877,
+          "max_down_pct_1h": -0.0968,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T15:00:00+00:00",
-          "entry": 62.61,
-          "max_up_pct_1h": 0.4472,
-          "max_down_pct_1h": -0.6069,
+          "time_utc": "2026-12-09T22:15:00+00:00",
+          "entry": 62.01,
+          "max_up_pct_1h": 0.8063,
+          "max_down_pct_1h": -0.2258,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T15:15:00+00:00",
-          "entry": 62.57,
-          "max_up_pct_1h": 0.5114,
-          "max_down_pct_1h": -0.6872,
+          "time_utc": "2026-12-09T22:30:00+00:00",
+          "entry": 62.16,
+          "max_up_pct_1h": 0.5631,
+          "max_down_pct_1h": -0.4665,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T15:30:00+00:00",
-          "entry": 62.67,
-          "max_up_pct_1h": 0.351,
-          "max_down_pct_1h": -0.8936,
+          "time_utc": "2026-12-09T22:45:00+00:00",
+          "entry": 62.18,
+          "max_up_pct_1h": 0.4986,
+          "max_down_pct_1h": -0.4986,
           "5m_early_turn": false
         },
         {
-          "time_utc": "2026-12-09T15:45:00+00:00",
-          "entry": 62.77,
-          "max_up_pct_1h": 0.0797,
-          "max_down_pct_1h": -1.2745,
+          "time_utc": "2026-12-09T23:00:00+00:00",
+          "entry": 62.0,
+          "max_up_pct_1h": 0.7903,
+          "max_down_pct_1h": -0.2097,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:15:00+00:00",
+          "entry": 61.95,
+          "max_up_pct_1h": 0.8717,
+          "max_down_pct_1h": -0.1614,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:30:00+00:00",
+          "entry": 62.4,
+          "max_up_pct_1h": 0.1442,
+          "max_down_pct_1h": -1.3141,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-09T23:45:00+00:00",
+          "entry": 62.32,
+          "max_up_pct_1h": 0.0963,
+          "max_down_pct_1h": -1.5404,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-10T00:00:00+00:00",
+          "entry": 62.16,
+          "max_up_pct_1h": 0.0965,
+          "max_down_pct_1h": -1.7214,
           "5m_early_turn": false
         }
       ]
