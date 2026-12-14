@@ -126,7 +126,7 @@ def main():
         output.write("\n")
     print(json.dumps({"generated_at": result["generated_at"], "errors": len(result["errors"])}, indent=2))
     # A partial API outage should still preserve diagnostics and the latest successful data.
-    if len(result["errors"]) == len(SYMBOLS) * len(INTERVALS) * 2:
+    if len(result["errors"]) == len(SYMBOLS) * len(INTERVALS):
         raise SystemExit("All Binance market requests failed; inspect data/latest.json")
 
 
