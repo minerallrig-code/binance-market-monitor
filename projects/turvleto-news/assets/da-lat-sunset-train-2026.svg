@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#123f56"/><stop offset=".58" stop-color="#e59b61"/><stop offset="1" stop-color="#f5d6a0"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#476f61"/><stop offset="1" stop-color="#1d4947"/></linearGradient>
+ <linearGradient id="train" x2="0" y2="1"><stop stop-color="#f5dfb0"/><stop offset="1" stop-color="#c68a45"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="925" cy="210" r="92" fill="#ffd99b" opacity=".9"/>
+<path d="M0 380 Q180 285 340 360 T680 335 T1200 345 V675 H0Z" fill="#6b8a70"/>
+<path d="M0 440 Q220 355 420 430 T820 390 T1200 420 V675 H0Z" fill="url(#hill)"/>
+<path d="M0 525 Q220 475 450 520 T900 500 T1200 520 V675 H0Z" fill="#244b48"/>
+<path d="M0 575 L1200 575" stroke="#d6b27a" stroke-width="9" opacity=".8"/>
+<path d="M0 598 L1200 598" stroke="#e8d1a9" stroke-width="5" opacity=".8"/>
+<g opacity=".9" fill="#f5bd62"><circle cx="140" cy="412" r="12"/><circle cx="176" cy="398" r="10"/><circle cx="210" cy="420" r="13"/><circle cx="1050" cy="420" r="12"/><circle cx="1090" cy="402" r="10"/></g>
+<g transform="translate(280 370)">
+ <path d="M0 105 H590 L555 40 H85 L45 0 H0Z" fill="url(#train)" stroke="#563f32" stroke-width="8"/>
+ <rect x="90" y="50" width="82" height="48" rx="5" fill="#244c5c"/><rect x="190" y="50" width="82" height="48" rx="5" fill="#244c5c"/><rect x="290" y="50" width="82" height="48" rx="5" fill="#244c5c"/><rect x="390" y="50" width="82" height="48" rx="5" fill="#244c5c"/>
+ <path d="M510 40 L555 40 L590 105 H510Z" fill="#b66e3c"/>
+ <circle cx="110" cy="115" r="27" fill="#1f3034" stroke="#d9c49b" stroke-width="8"/><circle cx="495" cy="115" r="27" fill="#1f3034" stroke="#d9c49b" stroke-width="8"/>
+ <path d="M0 0 L70 0 L70 105 H0Z" fill="#b96c43"/>
+</g>
+<g fill="#f4d18b"><path d="M70 550 q30 -65 60 0 q-30 -15 -60 0"/><path d="M165 545 q25 -55 50 0 q-25 -12 -50 0"/><path d="M1000 540 q30 -65 60 0 q-30 -15 -60 0"/><path d="M1090 545 q25 -55 50 0 q-25 -12 -50 0"/></g>
+<g fill="#173d42" opacity=".9"><path d="M70 430 l18 -80 18 80z"/><path d="M100 432 l18 -90 18 90z"/><path d="M1110 438 l18 -84 18 84z"/></g>
+<rect x="40" y="38" width="1120" height="599" rx="24" fill="none" stroke="#f4d7a2" stroke-width="4" opacity=".7"/>
+</svg>
