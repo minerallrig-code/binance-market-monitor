@@ -129,36 +129,8 @@
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 9,
+      "signals": 5,
       "results": [
-        {
-          "time_utc": "2026-12-18T22:15:00+00:00",
-          "entry": 1516.16,
-          "max_up_pct_1h": 0.806,
-          "max_down_pct_1h": -0.5131,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-18T22:30:00+00:00",
-          "entry": 1523.12,
-          "max_up_pct_1h": 0.3453,
-          "max_down_pct_1h": -0.6835,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-18T22:45:00+00:00",
-          "entry": 1519.25,
-          "max_up_pct_1h": 0.0968,
-          "max_down_pct_1h": -0.4305,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-18T23:00:00+00:00",
-          "entry": 1518.28,
-          "max_up_pct_1h": 0.5592,
-          "max_down_pct_1h": -0.3669,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-19T02:45:00+00:00",
           "entry": 1554.75,
