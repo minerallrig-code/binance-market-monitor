@@ -4,43 +4,8 @@
   "symbols": {
     "BTCUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 8,
+      "signals": 3,
       "results": [
-        {
-          "time_utc": "2026-12-19T13:15:00+00:00",
-          "entry": 47265.3,
-          "max_up_pct_1h": 0.1913,
-          "max_down_pct_1h": -0.2968,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-19T13:45:00+00:00",
-          "entry": 47277.1,
-          "max_up_pct_1h": 0.2498,
-          "max_down_pct_1h": -0.1597,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-19T14:00:00+00:00",
-          "entry": 47264.5,
-          "max_up_pct_1h": 0.2765,
-          "max_down_pct_1h": -0.1242,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-19T14:30:00+00:00",
-          "entry": 47354.2,
-          "max_up_pct_1h": 0.2,
-          "max_down_pct_1h": -0.2589,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-19T14:45:00+00:00",
-          "entry": 47267.1,
-          "max_up_pct_1h": 0.3846,
-          "max_down_pct_1h": -0.1001,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-19T15:00:00+00:00",
           "entry": 47296.4,
