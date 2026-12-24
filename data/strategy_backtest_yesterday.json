@@ -4,71 +4,8 @@
   "symbols": {
     "BTCUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 13,
+      "signals": 4,
       "results": [
-        {
-          "time_utc": "2026-12-23T06:45:00+00:00",
-          "entry": 47250.1,
-          "max_up_pct_1h": 0.4866,
-          "max_down_pct_1h": -0.0745,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:00:00+00:00",
-          "entry": 47339.3,
-          "max_up_pct_1h": 0.2972,
-          "max_down_pct_1h": -0.2628,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:15:00+00:00",
-          "entry": 47381.0,
-          "max_up_pct_1h": 0.1625,
-          "max_down_pct_1h": -0.3609,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:30:00+00:00",
-          "entry": 47416.8,
-          "max_up_pct_1h": 0.0869,
-          "max_down_pct_1h": -0.4707,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:45:00+00:00",
-          "entry": 47424.2,
-          "max_up_pct_1h": 0.0713,
-          "max_down_pct_1h": -0.4862,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:00:00+00:00",
-          "entry": 47301.1,
-          "max_up_pct_1h": 0.2366,
-          "max_down_pct_1h": -0.2273,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:15:00+00:00",
-          "entry": 47261.7,
-          "max_up_pct_1h": 0.3201,
-          "max_down_pct_1h": -0.2814,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:45:00+00:00",
-          "entry": 47275.9,
-          "max_up_pct_1h": 0.29,
-          "max_down_pct_1h": -0.3327,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T09:00:00+00:00",
-          "entry": 47371.1,
-          "max_up_pct_1h": 0.0,
-          "max_down_pct_1h": -0.7695,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-23T12:15:00+00:00",
           "entry": 47355.5,
@@ -101,50 +38,8 @@
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 11,
+      "signals": 5,
       "results": [
-        {
-          "time_utc": "2026-12-23T06:15:00+00:00",
-          "entry": 1525.18,
-          "max_up_pct_1h": 0.3606,
-          "max_down_pct_1h": -0.4865,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:00:00+00:00",
-          "entry": 1522.7,
-          "max_up_pct_1h": 0.5241,
-          "max_down_pct_1h": -0.067,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:15:00+00:00",
-          "entry": 1526.92,
-          "max_up_pct_1h": 0.1343,
-          "max_down_pct_1h": -0.4912,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:30:00+00:00",
-          "entry": 1527.63,
-          "max_up_pct_1h": 0.0877,
-          "max_down_pct_1h": -0.6625,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T07:45:00+00:00",
-          "entry": 1527.57,
-          "max_up_pct_1h": 0.0916,
-          "max_down_pct_1h": -0.6586,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:00:00+00:00",
-          "entry": 1523.83,
-          "max_up_pct_1h": 0.063,
-          "max_down_pct_1h": -0.4147,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-23T12:00:00+00:00",
           "entry": 1523.32,
@@ -184,85 +79,8 @@
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 17,
+      "signals": 6,
       "results": [
-        {
-          "time_utc": "2026-12-23T07:45:00+00:00",
-          "entry": 59.19,
-          "max_up_pct_1h": 0.2534,
-          "max_down_pct_1h": -0.4224,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:00:00+00:00",
-          "entry": 59.09,
-          "max_up_pct_1h": 0.4231,
-          "max_down_pct_1h": -0.2539,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:15:00+00:00",
-          "entry": 59.08,
-          "max_up_pct_1h": 0.22,
-          "max_down_pct_1h": -0.4909,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:30:00+00:00",
-          "entry": 59.05,
-          "max_up_pct_1h": 0.254,
-          "max_down_pct_1h": -0.4403,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T08:45:00+00:00",
-          "entry": 59.02,
-          "max_up_pct_1h": 0.305,
-          "max_down_pct_1h": -0.3897,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T09:00:00+00:00",
-          "entry": 59.15,
-          "max_up_pct_1h": 0.1691,
-          "max_down_pct_1h": -0.6593,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T09:30:00+00:00",
-          "entry": 58.95,
-          "max_up_pct_1h": 0.5089,
-          "max_down_pct_1h": -0.3223,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T09:45:00+00:00",
-          "entry": 58.96,
-          "max_up_pct_1h": 0.4919,
-          "max_down_pct_1h": -0.3392,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T10:00:00+00:00",
-          "entry": 59.14,
-          "max_up_pct_1h": 0.0845,
-          "max_down_pct_1h": -0.5411,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T10:15:00+00:00",
-          "entry": 59.14,
-          "max_up_pct_1h": 0.0676,
-          "max_down_pct_1h": -0.5749,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-23T10:30:00+00:00",
-          "entry": 58.97,
-          "max_up_pct_1h": 0.2883,
-          "max_down_pct_1h": -0.407,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-23T12:00:00+00:00",
           "entry": 59.13,
