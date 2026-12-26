@@ -4,112 +4,18 @@
   "symbols": {
     "BTCUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 2,
-      "results": [
-        {
-          "time_utc": "2026-12-25T10:45:00+00:00",
-          "entry": 50395.4,
-          "max_up_pct_1h": 0.0569,
-          "max_down_pct_1h": -0.6338,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:00:00+00:00",
-          "entry": 50120.9,
-          "max_up_pct_1h": 0.5397,
-          "max_down_pct_1h": -0.0002,
-          "5m_early_turn": false
-        }
-      ]
+      "signals": 0,
+      "results": []
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 4,
-      "results": [
-        {
-          "time_utc": "2026-12-25T11:00:00+00:00",
-          "entry": 1605.77,
-          "max_up_pct_1h": 0.5281,
-          "max_down_pct_1h": -0.1719,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:15:00+00:00",
-          "entry": 1605.19,
-          "max_up_pct_1h": 0.5644,
-          "max_down_pct_1h": -0.1115,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:30:00+00:00",
-          "entry": 1606.9,
-          "max_up_pct_1h": 0.4574,
-          "max_down_pct_1h": -0.1182,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:45:00+00:00",
-          "entry": 1609.42,
-          "max_up_pct_1h": 0.3001,
-          "max_down_pct_1h": -0.1963,
-          "5m_early_turn": false
-        }
-      ]
+      "signals": 0,
+      "results": []
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 7,
-      "results": [
-        {
-          "time_utc": "2026-12-25T10:30:00+00:00",
-          "entry": 62.5,
-          "max_up_pct_1h": 0.24,
-          "max_down_pct_1h": -0.544,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T10:45:00+00:00",
-          "entry": 62.32,
-          "max_up_pct_1h": 0.1926,
-          "max_down_pct_1h": -0.2567,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:00:00+00:00",
-          "entry": 62.18,
-          "max_up_pct_1h": 0.4342,
-          "max_down_pct_1h": -0.0161,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:15:00+00:00",
-          "entry": 62.26,
-          "max_up_pct_1h": 0.3052,
-          "max_down_pct_1h": -0.1927,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:30:00+00:00",
-          "entry": 62.29,
-          "max_up_pct_1h": 0.2569,
-          "max_down_pct_1h": -0.2408,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T11:45:00+00:00",
-          "entry": 62.34,
-          "max_up_pct_1h": 0.1765,
-          "max_down_pct_1h": -0.385,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T12:00:00+00:00",
-          "entry": 62.32,
-          "max_up_pct_1h": 0.1123,
-          "max_down_pct_1h": -1.2677,
-          "5m_early_turn": false
-        }
-      ]
+      "signals": 0,
+      "results": []
     }
   }
 }
