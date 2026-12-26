@@ -4,78 +4,8 @@
   "symbols": {
     "BTCUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 25,
+      "signals": 15,
       "results": [
-        {
-          "time_utc": "2026-12-25T21:45:00+00:00",
-          "entry": 49800.0,
-          "max_up_pct_1h": 0.9705,
-          "max_down_pct_1h": -0.2964,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:15:00+00:00",
-          "entry": 49808.3,
-          "max_up_pct_1h": 0.5784,
-          "max_down_pct_1h": -0.313,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:30:00+00:00",
-          "entry": 49890.2,
-          "max_up_pct_1h": 0.4133,
-          "max_down_pct_1h": -0.4766,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:45:00+00:00",
-          "entry": 49913.7,
-          "max_up_pct_1h": 0.366,
-          "max_down_pct_1h": -0.1927,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:00:00+00:00",
-          "entry": 50005.1,
-          "max_up_pct_1h": 0.0002,
-          "max_down_pct_1h": -0.5935,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:15:00+00:00",
-          "entry": 49849.2,
-          "max_up_pct_1h": 0.3043,
-          "max_down_pct_1h": -0.3615,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:30:00+00:00",
-          "entry": 49941.1,
-          "max_up_pct_1h": 0.1197,
-          "max_down_pct_1h": -0.5448,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:45:00+00:00",
-          "entry": 49882.9,
-          "max_up_pct_1h": 0.2682,
-          "max_down_pct_1h": -0.4288,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-26T00:15:00+00:00",
-          "entry": 49781.1,
-          "max_up_pct_1h": 0.5006,
-          "max_down_pct_1h": -0.0275,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-26T00:30:00+00:00",
-          "entry": 49896.0,
-          "max_up_pct_1h": 0.3543,
-          "max_down_pct_1h": -0.2577,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-26T00:45:00+00:00",
           "entry": 49889.5,
@@ -185,64 +115,8 @@
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 27,
+      "signals": 19,
       "results": [
-        {
-          "time_utc": "2026-12-25T21:45:00+00:00",
-          "entry": 1587.05,
-          "max_up_pct_1h": 1.0939,
-          "max_down_pct_1h": -0.2621,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:15:00+00:00",
-          "entry": 1589.16,
-          "max_up_pct_1h": 0.3329,
-          "max_down_pct_1h": -0.3945,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:30:00+00:00",
-          "entry": 1591.37,
-          "max_up_pct_1h": 0.1935,
-          "max_down_pct_1h": -0.5329,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T22:45:00+00:00",
-          "entry": 1587.82,
-          "max_up_pct_1h": 0.4176,
-          "max_down_pct_1h": -0.0863,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:00:00+00:00",
-          "entry": 1593.14,
-          "max_up_pct_1h": 0.0,
-          "max_down_pct_1h": -0.747,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:15:00+00:00",
-          "entry": 1587.67,
-          "max_up_pct_1h": 0.2438,
-          "max_down_pct_1h": -0.8459,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:30:00+00:00",
-          "entry": 1590.49,
-          "max_up_pct_1h": 0.066,
-          "max_down_pct_1h": -1.0217,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:45:00+00:00",
-          "entry": 1588.3,
-          "max_up_pct_1h": 0.301,
-          "max_down_pct_1h": -0.8852,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-26T10:45:00+00:00",
           "entry": 1573.98,
@@ -380,50 +254,8 @@
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 7,
+      "signals": 1,
       "results": [
-        {
-          "time_utc": "2026-12-25T22:45:00+00:00",
-          "entry": 61.29,
-          "max_up_pct_1h": 0.4079,
-          "max_down_pct_1h": -0.0489,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:00:00+00:00",
-          "entry": 61.5,
-          "max_up_pct_1h": 0.0,
-          "max_down_pct_1h": -0.6179,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:15:00+00:00",
-          "entry": 61.33,
-          "max_up_pct_1h": 0.2772,
-          "max_down_pct_1h": -0.5218,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:30:00+00:00",
-          "entry": 61.47,
-          "max_up_pct_1h": 0.0488,
-          "max_down_pct_1h": -0.7483,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-25T23:45:00+00:00",
-          "entry": 61.35,
-          "max_up_pct_1h": 0.0978,
-          "max_down_pct_1h": -0.5542,
-          "5m_early_turn": false
-        },
-        {
-          "time_utc": "2026-12-26T00:30:00+00:00",
-          "entry": 61.28,
-          "max_up_pct_1h": 0.3916,
-          "max_down_pct_1h": -0.2774,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-26T01:45:00+00:00",
           "entry": 61.28,
