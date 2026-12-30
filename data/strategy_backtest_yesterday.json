@@ -1,5 +1,5 @@
 {
-  "date_vietnam": "2026-12-29",
+  "date_vietnam": "2026-12-30",
   "method": "LONG-only historical signal audit: 1h EMA20/50 trend + 15m close above EMA20, RSI14 50-70 and positive MACD histogram; 5m RSI6/MACD rising is context only. Entry at next 15m open; measure next 1h high/low excursion. No fees, slippage, funding, stop/target or position sizing. Not a profitability backtest.",
   "symbols": {
     "BTCUSDT": {
@@ -9,13 +9,71 @@
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 0,
-      "results": []
+      "signals": 4,
+      "results": [
+        {
+          "time_utc": "2026-12-30T14:15:00+00:00",
+          "entry": 1589.17,
+          "max_up_pct_1h": 0.1775,
+          "max_down_pct_1h": -0.9527,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T14:30:00+00:00",
+          "entry": 1583.77,
+          "max_up_pct_1h": 0.4957,
+          "max_down_pct_1h": -1.2906,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T14:45:00+00:00",
+          "entry": 1585.28,
+          "max_up_pct_1h": 0.3999,
+          "max_down_pct_1h": -1.3846,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T15:00:00+00:00",
+          "entry": 1582.22,
+          "max_up_pct_1h": 0.3369,
+          "max_down_pct_1h": -1.1939,
+          "5m_early_turn": false
+        }
+      ]
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 0,
-      "results": []
+      "signals": 4,
+      "results": [
+        {
+          "time_utc": "2026-12-30T09:00:00+00:00",
+          "entry": 60.59,
+          "max_up_pct_1h": 0.033,
+          "max_down_pct_1h": -0.6932,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T09:15:00+00:00",
+          "entry": 60.56,
+          "max_up_pct_1h": 0.0165,
+          "max_down_pct_1h": -0.644,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T09:30:00+00:00",
+          "entry": 60.4,
+          "max_up_pct_1h": 0.0331,
+          "max_down_pct_1h": -0.4967,
+          "5m_early_turn": false
+        },
+        {
+          "time_utc": "2026-12-30T09:45:00+00:00",
+          "entry": 60.2,
+          "max_up_pct_1h": 0.4485,
+          "max_down_pct_1h": -0.1661,
+          "5m_early_turn": false
+        }
+      ]
     }
   }
 }
