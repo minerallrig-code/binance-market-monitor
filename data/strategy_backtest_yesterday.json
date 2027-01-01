@@ -57,15 +57,8 @@
     },
     "SOLUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 7,
+      "signals": 6,
       "results": [
-        {
-          "time_utc": "2026-12-31T11:15:00+00:00",
-          "entry": 61.01,
-          "max_up_pct_1h": 1.0818,
-          "max_down_pct_1h": 0.0,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2026-12-31T11:30:00+00:00",
           "entry": 61.31,
