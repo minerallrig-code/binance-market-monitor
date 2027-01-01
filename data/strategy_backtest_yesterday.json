@@ -9,15 +9,8 @@
     },
     "ETHUSDT": {
       "data_source": "OKX public swap history",
-      "signals": 14,
+      "signals": 13,
       "results": [
-        {
-          "time_utc": "2026-12-31T22:45:00+00:00",
-          "entry": 1606.97,
-          "max_up_pct_1h": 0.0,
-          "max_down_pct_1h": -0.8276,
-          "5m_early_turn": false
-        },
         {
           "time_utc": "2027-01-01T06:45:00+00:00",
           "entry": 1601.98,
